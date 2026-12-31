@@ -4,6 +4,11 @@ Five agent setups from three public repositories, at fixed commits. All are teac
 This checks that guardgap works on code it wasn't written for. It is far too small a sample to say
 anything about agents in general.
 
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/images/results-mobile.svg">
+  <img src="docs/images/results.svg" width="100%" alt="14 rules in five agent setups. 12 were tested, 2 were real gaps, both in the record reader. guardgap also raised 2 false alarms there.">
+</picture>
+
 | Agent | Commit | Rules | Caught by the tests guardgap ran | Caught by the full suite |
 | --- | --- | --- | --- | --- |
 | Payments, [Agentic-AI-Engineering](https://github.com/PacktPublishing/Agentic-AI-Engineering) ch. 5 | `895aac1` | 1 | 1 | 1 |

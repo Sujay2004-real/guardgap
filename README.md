@@ -1,5 +1,10 @@
 # guardgap
 
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/images/hero-mobile.svg">
+  <img src="docs/images/hero.svg" width="100%" alt="Ten rules drawn as chess pawns, each lifted off the board in turn. The demo&#39;s own tests notice 1 of 10. guardgap writes the other nine tests.">
+</picture>
+
 [![tests](https://github.com/Sujay2004-real/guardgap/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Sujay2004-real/guardgap/actions/workflows/tests.yml)
 
 **Find the permission tests your AI agent is missing, then write and prove them.**
@@ -36,10 +41,22 @@ def test_approval_give_credit():
 
 It found the 49/50 limit by itself. This is a demo built to have gaps, not evidence about real projects.
 
+## On real agents
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/images/results-mobile.svg">
+  <img src="docs/images/results.svg" width="100%" alt="14 rules in five agent setups. 12 were tested, 2 were real gaps, both in the record reader. guardgap also raised 2 false alarms there.">
+</picture>
+
 On five agent setups from three public repositories, it found two real gaps among 14 rules, and
 raised two false alarms. See [RESULTS.md](RESULTS.md).
 
 ## How it works
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/images/steps-mobile.svg">
+  <img src="docs/images/steps.svg" width="100%" alt="1: remove a rule. 2: run your tests; if they all pass, that is a gap. 3: find the edge, where 49 runs and 50 asks for approval. 4: prove the test passes with the rule in place and fails with it removed.">
+</picture>
 
 1. **List the rules** the agent enforces, following handoffs.
 2. **Remove one rule** in memory and run your tests. Your files are not changed.
