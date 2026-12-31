@@ -1,5 +1,7 @@
 # guardgap
 
+[![tests](https://github.com/Sujay2004-real/guardgap/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Sujay2004-real/guardgap/actions/workflows/tests.yml)
+
 **Find the permission tests your AI agent is missing, then write and prove them.**
 
 Your agent has rules: refunds over 500 are blocked, deleting an account needs approval, the
@@ -96,8 +98,8 @@ Useful options:
   detected; use `--isolate` for a fresh process each time.
 - Tests that start another Python process still see every rule there, so a `MISSED` rule may
   really be tested. guardgap warns when this happens.
-- Tested only on Windows with Python 3.14 and openai-agents 0.24, 0.25 and 0.30. MCP tools and
-  agents used as tools are not covered.
+- Needs Python 3.10+ and openai-agents 0.19+. Every push is tested on Linux, Windows and macOS.
+- MCP tools and agents used as tools are not covered.
 
 ## Related work
 
