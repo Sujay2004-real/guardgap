@@ -1,9 +1,6 @@
 # guardgap
 
-<picture>
-  <source media="(max-width: 600px)" srcset="docs/images/hero-mobile.svg">
-  <img src="docs/images/hero.svg" width="100%" alt="Ten rules drawn as chess pawns, each lifted off the board in turn. The demo&#39;s own tests notice 1 of 10. guardgap writes the other nine tests.">
-</picture>
+<img src="docs/images/banner.svg" width="100%" alt="Ten rules under a lamp. The demo&#39;s tests notice 1 of 10 being removed. guardgap writes the other nine.">
 
 [![tests](https://github.com/Sujay2004-real/guardgap/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Sujay2004-real/guardgap/actions/workflows/tests.yml)
 
